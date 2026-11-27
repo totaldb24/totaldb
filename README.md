@@ -14,6 +14,7 @@
 - [렌트·분양·병원 CPA DB](https://totaldb24.com/cpa-market-db/)
 - [DB 구매 단가표 · 무료 샘플 · API](https://totaldb24.com/db-price-sample/)
 - [토탈DB24 공식 데이터 리서치 허브 (Blog)](https://blog.totaldb24.com/)
+- **Global Press Release (openPR, Nov 2026):** [TotalDB24 Upgrades Automated B2B Business Data Verification](https://www.openpr.com/news/4700441/totaldb24-upgrades-automated-b2b-business-data-verification)
 
 ## License
 Creative Commons Attribution 4.0 International (CC BY 4.0)
